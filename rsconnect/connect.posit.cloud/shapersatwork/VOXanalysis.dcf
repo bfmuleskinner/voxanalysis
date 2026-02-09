@@ -1,0 +1,10 @@
+name: VOXanalysis
+title:
+username: shapersatwork
+account: shapersatwork
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 019c42e7-0eb8-197b-71a4-5c8f7599b219
+bundleId:
+url: https://connect.posit.cloud/shapersatwork/content/019c42e7-0eb8-197b-71a4-5c8f7599b219
+version: 1

@@ -1,0 +1,11 @@
+name: project
+title:
+username:
+account: verbalbehavior
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 6801626
+bundleId: 6306798
+url: https://behavior.shinyapps.io/project/
+when: 1663277566.17658
+lastSyncTime: 1663277566.17659
